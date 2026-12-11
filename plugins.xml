@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugins>
+  <pyqgis_plugin name="Podklady CZ" version="0.29">
+    <description>Neoficiální nástroj pro rychlé přidávání WMS a WFS vrstev ČÚZK, AOPK ČR a ČGS</description>
+    <about>Neoficiální, svépomocí vytvořený plugin pro rychlé přidávání mapových podkladů jedním kliknutím. Oranžové tlačítko přidává WMS vrstvy (ČÚZK, AOPK ČR, ČGS) a sady podkladů, modré tlačítko vektorová data z WFS jen pro zobrazený výřez, s možností uložení do GeoPackage, SHP, GeoJSON nebo DXF. Umí i vlastní uložená připojení z QGISu. Seznam vrstev se upravuje v grafickém editoru a dá se sdílet s kolegy, hledat lze přes Ctrl+Shift+C. Data a služby patří jejich poskytovatelům a platí pro ně jejich podmínky užití. Plugin si při prvním spuštění přidá do QGISu svůj repozitář (github.com/Jesenik/podklady_cz), aby šel aktualizovat.</about>
+    <version>0.29</version>
+    <qgis_minimum_version>3.28</qgis_minimum_version>
+    <qgis_maximum_version>4.99</qgis_maximum_version>
+    <homepage>https://github.com/Jesenik/podklady_cz</homepage>
+    <repository>https://github.com/Jesenik/podklady_cz</repository>
+    <tracker>https://github.com/Jesenik/podklady_cz/issues</tracker>
+    <file_name>podklady_cz.zip</file_name>
+    <icon>https://raw.githubusercontent.com/Jesenik/podklady_cz/main/icon.svg</icon>
+    <author_name>Gasthaus Bande</author_name>
+    <download_url>https://raw.githubusercontent.com/Jesenik/podklady_cz/main/podklady_cz.zip</download_url>
+    <experimental>False</experimental>
+    <deprecated>False</deprecated>
+    <tags>python, wms, wfs, cuzk, aopk, cgs, czech</tags>
+  </pyqgis_plugin>
+</plugins>
